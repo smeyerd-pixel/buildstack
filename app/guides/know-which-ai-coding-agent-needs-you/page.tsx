@@ -82,7 +82,7 @@ export default function Guide() {
 
       <H2>Quick recap</H2>
       <ul className="list-disc space-y-1 pl-6"><li>Put all your agents in one workspace that knows their state (trix, Herdr or DreamCoder), each on its own branch.</li><li>Let waiting agents ping you and jump straight to them instead of cycling tabs.</li><li>Pre-approve only safe commands, answer risky prompts yourself, and review finished work in batches before you merge.</li></ul>
-      <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/run-ai-coding-agents-in-parallel">run agents in parallel</Link>, <Link className="underline" href="/guides/switch-ai-coding-agents-without-losing-work">switch agents without losing work</Link>, <Link className="underline" href="/guides/speed-up-github-actions-for-ai-agent-prs">speed up checks for agent PRs</Link>, <Link className="underline" href="/use-case/coding-agents">best coding agents</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
+      <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/check-on-your-ai-coding-agent-from-your-phone">check on your agent from your phone</Link>, <Link className="underline" href="/guides/run-ai-coding-agents-in-parallel">run agents in parallel</Link>, <Link className="underline" href="/guides/switch-ai-coding-agents-without-losing-work">switch agents without losing work</Link>, <Link className="underline" href="/guides/speed-up-github-actions-for-ai-agent-prs">speed up checks for agent PRs</Link>, <Link className="underline" href="/use-case/coding-agents">best coding agents</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
     </article>
   );
 }
