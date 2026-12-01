@@ -76,7 +76,7 @@ export default function Guide() {
 
       <H2>Quick recap</H2>
       <ul className="list-disc space-y-1 pl-6"><li>Install Modern Web Guidance so your agent looks up today&apos;s browser features before it writes front-end code.</li><li>Say which browsers you support, scan your existing code, and name the built-in feature you want.</li><li>Check the result in a real browser and with the keyboard before you push.</li></ul>
-      <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/check-ai-code-before-you-ship">check AI code before you ship</Link>, <Link className="underline" href="/guides/write-a-spec-for-your-ai-coding-agent">write a spec your agent follows</Link>, <Link className="underline" href="/use-case/coding-agents">best AI coding agents</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
+      <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/check-ai-code-before-you-ship">check AI code before you ship</Link>, <Link className="underline" href="/guides/write-a-spec-for-your-ai-coding-agent">write a spec your agent follows</Link>, <Link className="underline" href="/guides/add-an-animated-background-to-your-landing-page">add an animated background to your landing page</Link>, <Link className="underline" href="/use-case/coding-agents">best AI coding agents</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
     </article>
   );
 }
