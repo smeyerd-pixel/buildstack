@@ -73,6 +73,7 @@ export default function Guide() {
       <H2>Quick recap</H2>
       <ul className="list-disc space-y-1 pl-6"><li>Talk first, then have the agent save a short spec: goal, what exists, steps, out of scope, done when.</li><li>Get a fresh session to review it before any code is written.</li><li>Build one step at a time on a branch, check the done list, keep the spec.</li></ul>
       <p className="text-sm text-gray-500">Picking an agent? See our <Link className="underline" href="/use-case/coding-agents">best AI coding agents</Link>, <Link className="underline" href="/compare">side-by-side comparisons</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
+      <p className="text-sm text-gray-500">Designed your screens in Claude Design? The standalone site closes December 14, 2026; see <Link className="underline" href="/guides/save-your-claude-design-projects-before-it-closes">how to save your Claude Design projects and where to keep designing</Link>.</p>
     </article>
   );
 }

@@ -101,6 +101,7 @@ export default function Guide() {
       <H2>Quick recap</H2>
       <ul className="list-disc space-y-1 pl-6"><li>Install the free Shaders app and run <code>npx shaders mcp</code> once.</li><li>Ask for three light hero ideas with your headline drawn on top, then tweak one by hand.</li><li>Install it as component code with a plain background behind it, and test on your phone.</li></ul>
       <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/make-ai-coding-agent-write-modern-web-code">make your agent write modern web code</Link>, <Link className="underline" href="/guides/make-a-launch-video-with-your-ai-coding-agent">make a launch video with your agent</Link>, <Link className="underline" href="/use-case/ui-design">the best AI design tools</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
+      <p className="text-sm text-gray-500">Designed your screens in Claude Design? The standalone site closes December 14, 2026; see <Link className="underline" href="/guides/save-your-claude-design-projects-before-it-closes">how to save your Claude Design projects and where to keep designing</Link>.</p>
     </article>
   );
 }
