@@ -67,6 +67,7 @@ export default function Guide() {
       <H2>Quick recap</H2>
       <ul className="list-disc space-y-1 pl-6"><li>Clone, don&apos;t install or open, until you&apos;ve scanned.</li><li>A dangerous verdict from a stranger&apos;s repo means walk away; a clean one still isn&apos;t proof.</li><li>Run strangers&apos; code in a throwaway box, guard your agent, and rotate any key that leaked.</li></ul>
       <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/use-a-github-repo">how to use someone else&apos;s GitHub repo</Link>, <Link className="underline" href="/guides/check-claude-code-extension-backdoor">check your Claude Code extension for the backdoor</Link>, and <Link className="underline" href="/guides/connect-ai-agent-to-your-apps-safely">connect your agent to your apps safely</Link>. More tools: <Link className="underline" href="/use-case/coding-agents">coding agents</Link> and <Link className="underline" href="/new">newest AI tools</Link>.</p>
+      <p className="text-sm text-gray-500">Want to know if the packages your agent installed have known security holes? See <Link className="underline" href="/guides/check-your-app-packages-for-security-holes">how to check your app&apos;s packages (and make your agent check before it installs one)</Link>.</p>
     </article>
   );
 }
