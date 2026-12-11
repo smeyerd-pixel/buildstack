@@ -75,6 +75,7 @@ export default function Guide() {
       <p className="text-sm text-gray-500">Disk filling up from all those project copies, node_modules folders or downloaded models? See <Link className="underline" href="/guides/free-up-disk-space-after-ai-coding-agents">how to safely clear what your AI coding agents left behind</Link>.</p>
       <p className="text-sm text-gray-500">New in November 2026: <Link className="underline" href="/tools/inkling-2-mini">Inkling 2 Mini</Link>, a free open-weights coding model that needs about 20GB of memory (<code>ollama run inkling-2-mini</code>); see <Link className="underline" href="/guides/know-which-ai-coding-agent-needs-you">how to run several agents without babysitting them</Link>. Picking an agent? See our <Link className="underline" href="/use-case/coding-agents">best AI coding agents</Link>, <Link className="underline" href="/compare">side-by-side comparisons</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
       <p className="text-sm text-gray-500">Rather not pay for a subscription at all? See <Link className="underline" href="/guides/build-an-app-with-ai-for-free">how to build your app with an AI coding agent for $0</Link>.</p>
+      <p className="text-sm text-gray-500">Want privacy without a powerful laptop? See <Link className="underline" href="/guides/keep-customer-data-out-of-your-ai-coding-agent">how to keep customer data and API keys out of your AI coding agent</Link>.</p>
     </article>
   );
 }
