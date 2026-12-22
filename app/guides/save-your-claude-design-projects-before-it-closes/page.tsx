@@ -110,6 +110,7 @@ export default function Guide() {
       <H2>Quick recap</H2>
       <ul className="list-disc space-y-1 pl-6"><li>The standalone Claude Design site closes December 14, 2026; chats and comments don&apos;t move or download.</li><li>Save your decisions to a notes file, download a ZIP of every project, then move design systems and projects into Claude.</li><li>Keep designing in Claude artifacts or import the ZIP into Magic Patterns, then let your coding agent build it one screen at a time.</li></ul>
       <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/write-a-spec-for-your-ai-coding-agent">write a spec your coding agent will follow</Link>, <Link className="underline" href="/guides/add-an-animated-background-to-your-landing-page">add an animated background to your landing page</Link>, <Link className="underline" href="/guides/make-ai-coding-agent-write-modern-web-code">make your agent write modern web code</Link>, <Link className="underline" href="/use-case/ui-design">the best AI UI and design tools</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
+      <p className="text-sm text-gray-500">Looking for a design tool that keeps designs in your repo? See <Link className="underline" href="/guides/design-app-screens-with-ai-before-you-build">how to design your app screens with AI before you build them</Link>.</p>
     </article>
   );
 }
