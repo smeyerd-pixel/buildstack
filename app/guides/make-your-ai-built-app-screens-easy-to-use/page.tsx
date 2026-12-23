@@ -122,6 +122,7 @@ export default function Guide() {
       <ul className="list-disc space-y-1 pl-6"><li>AI agents decorate when they don&apos;t know a screen&apos;s job, so tell them the job in one sentence.</li><li>Install the free No Slop UI skill, and always ask for a review and the smallest fix before a redesign.</li><li>Compare old and new with the same data at laptop and phone sizes, then save your decisions in AGENTS.md.</li></ul>
       <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/test-your-website-with-ai-users">test your website with AI users</Link>, <Link className="underline" href="/guides/add-an-animated-background-to-your-landing-page">add an animated background to your landing page</Link>, <Link className="underline" href="/use-case/ui-design">the best AI UI and design tools</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
       <p className="text-sm text-gray-500">Want to choose how a screen looks before your agent builds it? See <Link className="underline" href="/guides/design-app-screens-with-ai-before-you-build">how to design your app screens with AI before you build them</Link>.</p>
+      <p className="text-sm text-gray-500">Prefer to choose between sketches before anything is built? See <Link className="underline" href="/guides/pick-ui-sketches-before-your-coding-agent-builds">how to pick UI sketches before your coding agent builds them</Link>.</p>
     </article>
   );
 }
