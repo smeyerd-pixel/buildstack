@@ -123,6 +123,7 @@ export default function Guide() {
       <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/test-your-website-with-ai-users">test your website with AI users</Link>, <Link className="underline" href="/guides/add-an-animated-background-to-your-landing-page">add an animated background to your landing page</Link>, <Link className="underline" href="/use-case/ui-design">the best AI UI and design tools</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
       <p className="text-sm text-gray-500">Want to choose how a screen looks before your agent builds it? See <Link className="underline" href="/guides/design-app-screens-with-ai-before-you-build">how to design your app screens with AI before you build them</Link>.</p>
       <p className="text-sm text-gray-500">Prefer to choose between sketches before anything is built? See <Link className="underline" href="/guides/pick-ui-sketches-before-your-coding-agent-builds">how to pick UI sketches before your coding agent builds them</Link>.</p>
+      <p className="text-sm text-gray-500">Want your agent to remember what you like from one session to the next? See <Link className="underline" href="/guides/teach-your-ai-coding-agent-your-design-taste">how to teach your AI coding agent your design taste</Link>.</p>
     </article>
   );
 }

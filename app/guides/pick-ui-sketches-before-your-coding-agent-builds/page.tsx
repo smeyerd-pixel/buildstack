@@ -136,6 +136,7 @@ export default function Guide() {
       <H2>Quick recap</H2>
       <ul className="list-disc space-y-1 pl-6"><li>Install free tastelab and connect it to Claude Code, Codex, Cursor, OpenCode or Pi as an MCP server.</li><li>Ask your agent for sketches before it writes code, then pick, comment, edit copy or draw in the browser tab.</li><li>Click Done, build this, compare the built screen with your sketch, and use Cherrypick to start from websites you like.</li></ul>
       <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/design-app-screens-with-ai-before-you-build">design your app screens with AI before you build them</Link>, <Link className="underline" href="/guides/make-your-ai-built-app-screens-easy-to-use">make your AI-built app screens easy to use</Link>, <Link className="underline" href="/guides/write-a-spec-for-your-ai-coding-agent">write a spec your coding agent will follow</Link>, <Link className="underline" href="/use-case/ui-design">the best AI UI and design tools</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
+      <p className="text-sm text-gray-500">Want your agent to remember what you like from one session to the next? See <Link className="underline" href="/guides/teach-your-ai-coding-agent-your-design-taste">how to teach your AI coding agent your design taste</Link>.</p>
     </article>
   );
 }
