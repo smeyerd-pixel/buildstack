@@ -113,6 +113,7 @@ export default function Guide() {
       <H2>Quick recap</H2>
       <ul className="list-disc space-y-1 pl-6"><li>Install OpenQodex in your repo with your agent, or with <code>npx openqodex init</code> in your terminal.</li><li>Before every push, review the change: scanners check for secrets and security problems, then a fresh reviewer gives a second opinion.</li><li>Read the verdict and report, send real problems back to your agent, review again, and test the app yourself before you rely on it.</li></ul>
       <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/check-ai-code-before-you-ship">check AI code before you ship</Link>, <Link className="underline" href="/guides/review-a-huge-ai-written-pull-request">review a huge AI-written pull request</Link>, <Link className="underline" href="/guides/see-what-your-ai-agent-changed-before-you-merge">see what your AI agent changed before you merge</Link>, <Link className="underline" href="/guides/keep-ai-code-behind-a-quality-gate">keep AI code behind a quality gate</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
+      <p className="text-sm text-gray-500">Does your app call Stripe, OpenAI or another outside API? See <Link className="underline" href="/guides/catch-retired-api-calls-in-ai-written-code">how to catch retired API calls in AI-written code before you merge</Link>.</p>
     </article>
   );
 }
