@@ -103,6 +103,7 @@ export default function Guide() {
       <H2>Quick recap</H2>
       <ul className="list-disc space-y-1 pl-6"><li>Start with a free agent like Freebuff (no card), one folder per app, and check whether your country gets full or limited mode.</li><li>Plan first with /interview and /plan (or draw the screens in Doan), then build one step at a time and save each working version.</li><li>Publish on a free tier, never paste secrets into a free model, and only pay once free is clearly holding you back.</li></ul>
       <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/write-a-spec-for-your-ai-coding-agent">write a spec your coding agent will follow</Link>, <Link className="underline" href="/guides/pick-an-ai-model-for-your-coding-agent">which AI model your coding agent should use</Link>, <Link className="underline" href="/guides/cut-your-ai-agent-token-bill">cut your AI agent&apos;s token bill</Link>, <Link className="underline" href="/use-case/coding-agents">the best AI coding agents</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
+    <p className="text-sm text-gray-500">Want several people to see changes without refreshing? See <Link className="underline" href="/guides/build-a-realtime-app-with-your-ai-coding-agent">how to build a live realtime app with your AI coding agent</Link>.</p>
     </article>
   );
 }
