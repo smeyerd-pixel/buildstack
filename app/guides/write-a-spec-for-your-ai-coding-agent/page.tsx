@@ -75,6 +75,7 @@ export default function Guide() {
       <p className="text-sm text-gray-500">Picking an agent? See our <Link className="underline" href="/use-case/coding-agents">best AI coding agents</Link>, <Link className="underline" href="/compare">side-by-side comparisons</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
       <p className="text-sm text-gray-500">Designed your screens in Claude Design? The standalone site closes December 14, 2026; see <Link className="underline" href="/guides/save-your-claude-design-projects-before-it-closes">how to save your Claude Design projects and where to keep designing</Link>.</p>
       <p className="text-sm text-gray-500">Tired of explaining the same project to every AI tool? See <Link className="underline" href="/guides/give-your-ai-tools-one-shared-memory">how to give Claude, ChatGPT and Cursor one shared memory</Link>.</p>
+      <p className="text-sm text-gray-500">Want to test a plan with real people before building everything? See <Link className="underline" href="/guides/test-your-app-idea-with-a-shareable-ai-prototype">how to test an app idea with a small AI prototype you can share as a link</Link>.</p>
     </article>
   );
 }

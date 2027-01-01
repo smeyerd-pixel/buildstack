@@ -119,6 +119,7 @@ export default function Guide() {
       <H2>Quick recap</H2>
       <ul className="list-disc space-y-1 pl-6"><li>Connect 21st to your coding agent with one setup command in your project folder.</li><li>Save real screens you like with a reason, and write your preferences as plain rules with reasons.</li><li>Ask for directions on the canvas, pick one, build it, and check the commit for UI bugs before you merge.</li></ul>
       <p className="text-sm text-gray-500">Related: <Link className="underline" href="/guides/pick-ui-sketches-before-your-coding-agent-builds">pick UI sketches before your coding agent builds them</Link>, <Link className="underline" href="/guides/design-app-screens-with-ai-before-you-build">design your app screens with AI before you build them</Link>, <Link className="underline" href="/guides/make-your-ai-built-app-screens-easy-to-use">make your AI-built app screens easy to use</Link>, <Link className="underline" href="/use-case/ui-design">the best AI UI and design tools</Link>, or <Link className="underline" href="/new">the newest AI tools</Link>.</p>
+      <p className="text-sm text-gray-500">Want to put your design taste into a prototype people can try today? Follow <Link className="underline" href="/guides/test-your-app-idea-with-a-shareable-ai-prototype">how to turn design references into a shareable AI prototype</Link>.</p>
     </article>
   );
 }
